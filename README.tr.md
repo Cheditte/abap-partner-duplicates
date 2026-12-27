@@ -1,12 +1,12 @@
 # SAP’de olası mükerrer iş ortaklarını bulun
 
-> [English](README.md) | **Türkçe**
+[English](README.md) · **Türkçe** · [Rehber](docs/tr/WALKTHROUGH.md) · [Şemalar](docs/assets/README.md)
 
-**Tek bir ABAP raporu kurun. Seçtiğiniz iş ortaklarını tarayın. Nedenleri inceleyin.**
+![Rapor iki SAP iş ortağını karşılaştırır ve neden mükerrer olabileceklerini gösterir.](docs/assets/cover-tr.png)
 
-`ZCHE_DUPL_FIND`, SAP’de aynı kişi veya şirket için açılmış olabilecek Business Partner (BP / iş ortağı) kayıtlarını bulmanıza yardımcı olur. İsim, vergi numarası, IBAN, adres, telefon ve e-posta bilgilerini karşılaştırır; aday çiftleri bir puan ve gerekçeyle gösterir.
+İki iş ortağı aynı adresi veya telefonu kullanabilir. `ZCHE_DUPL_FIND` hangi alanların eşleştiğini gösterir. Böylece iki kaydın aynı kişiye veya firmaya ait olup olmadığını inceleyebilirsiniz. Rapor ad, vergi numarası, IBAN, adres, telefon ve e-postayı karşılaştırır.
 
-![İş ortaklarını seçin, karşılaştırın ve adayları inceleyin](docs/assets/review-flow-tr.svg)
+![Kimlik, ad ve iletişim verilerini karşılaştırın. Aday çiftleri puana ve gerekçelere göre inceleyin.](docs/assets/review-flow-tr.png)
 
 **Mükerrer** veya **Mükerrer değil** kararı kaydedebilirsiniz. Kararlar ayrı tutulur; rapor BP ana verisini birleştirmez, bloke etmez veya silmez. Puan, inceleme sırasını belirlemeye yardımcı olur; olasılık veya kesin kimlik kararı değildir.
 

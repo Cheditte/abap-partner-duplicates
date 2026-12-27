@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc" xml:lang="tr">
+<title id="title">Kayıtlardan aday çiftlere</title>
+<desc id="desc">Kimlik, ad ve iletişim verilerini karşılaştırın. Aday çiftleri puana ve gerekçelere göre inceleyin.</desc>
+<rect width="1600" height="900" fill="#FCFBF9"/>
+<text x="65" y="91" font-family="Segoe UI" font-size="51" font-weight="600" text-anchor="start" fill="#271F32">Kayıtlardan aday çiftlere</text>
+<text x="1534" y="87" font-family="Consolas" font-size="29" font-weight="400" text-anchor="end" fill="#595568">abap-partner-duplicates</text>
+<path d="M66 136H1534" stroke="#DAD8E0" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(78 219) scale(1.7083333333333333)"><path d="M5 9H43Q46 9 46 12V36Q46 39 43 39H5Q2 39 2 36V12Q2 9 5 9Z M15 16A5 5 0 1 0 15 26A5 5 0 1 0 15 16M7 33Q9 26 15 26Q21 26 23 33M29 20H40M29 27H37" stroke="#635D76" stroke-width="2.1365853658536587" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><text x="206" y="273" font-family="Segoe UI" font-size="38" font-weight="600" text-anchor="start" fill="#271F32">Ad ve adres</text><circle cx="610" cy="260" r="8" fill="#C7DD64" stroke="#271F32" stroke-width="2.5"/>
+<g transform="translate(78 406) scale(1.7083333333333333)"><path d="M5 5H43V43H5Z M5 17H43M17 5V43M5 30H17 M24 29L28 33L36 24" stroke="#635D76" stroke-width="2.1365853658536587" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><text x="206" y="460" font-family="Segoe UI" font-size="38" font-weight="600" text-anchor="start" fill="#271F32">Vergi no. ve IBAN</text><circle cx="610" cy="447" r="8" fill="#C7DD64" stroke="#271F32" stroke-width="2.5"/>
+<g transform="translate(78 593) scale(1.7083333333333333)"><path d="M6 6H42Q45 6 45 9V32Q45 35 42 35H6Q3 35 3 32V9Q3 6 6 6ZM24 35V42M14 42H34 M12 15H36 M12 21H26 M12 27H30" stroke="#635D76" stroke-width="2.1365853658536587" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><text x="206" y="647" font-family="Segoe UI" font-size="38" font-weight="600" text-anchor="start" fill="#271F32">Telefon ve e-posta</text><circle cx="610" cy="634" r="8" fill="#C7DD64" stroke="#271F32" stroke-width="2.5"/>
+<path d="M619 260H651Q680 260 680 289V418Q680 447 709 447H773M619 634H651Q680 634 680 605V476Q680 447 709 447M619 447H680" stroke="#635D76" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M758 437 L773 447 L758 457" stroke="#635D76" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(880 345) scale(2.5833333333333335)"><path d="M3 4H25V29H3Z M30 19H45V44H22V34 M8 12H19M8 18H17M31 28H39M28 35H38" stroke="#635D76" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="942" y="556" font-family="Segoe UI" font-size="38" font-weight="600" text-anchor="middle" fill="#271F32">Aday çift</text>
+<path d="M1110 437 H1200" stroke="#635D76" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M1185 427 L1200 437 L1185 447" stroke="#635D76" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="1110" cy="437" r="8" fill="#C7DD64" stroke="#271F32" stroke-width="2.5"/>
+<g transform="translate(1298 348) scale(2.4583333333333335)"><path d="M4 5H35V15M4 5V41H17M11 14H26M11 22H17 M30 19A11 11 0 1 1 30 41A11 11 0 1 1 30 19M38 38L45 45M25 30L29 34L35 26" stroke="#635D76" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1357" y="556" font-family="Segoe UI" font-size="38" font-weight="600" text-anchor="middle" fill="#271F32">İnceleme</text>
+<text x="1357" y="612" font-family="Segoe UI" font-size="31" font-weight="400" text-anchor="middle" fill="#595568">Puan ve gerekçeler</text>
+<path d="M66 774H1534" stroke="#DAD8E0" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="800" y="849" font-family="Segoe UI" font-size="34" font-weight="400" text-anchor="middle" fill="#595568">Puan inceleme sırasını belirler. Olasılık yüzdesi değildir.</text>
+</svg>

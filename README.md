@@ -1,12 +1,12 @@
-# Find likely duplicate business partners in SAP
+# Find potential duplicates in SAP Business Partner
 
-> **English** | [Türkçe](README.tr.md)
+**English** · [Türkçe](README.tr.md) · [Walkthrough](docs/WALKTHROUGH.md) · [Diagrams](docs/assets/README.md)
 
-**Install one ABAP report. Scan selected business partners. Review the reasons.**
+![The report compares two SAP business partners and shows why they might be duplicates.](docs/assets/cover-en.png)
 
-`ZCHE_DUPL_FIND` helps you find SAP Business Partner (BP) records that may refer to the same person or company. It compares names, tax numbers, IBANs, addresses, phone numbers and email addresses, then shows candidate pairs with a score and an explanation.
+Two partners can share an address or a phone number. `ZCHE_DUPL_FIND` shows which fields match so you can decide whether both records refer to the same person or company. It checks names, tax numbers, IBANs, addresses, phone numbers and email addresses.
 
-![Choose a BP scope, compare records and review the candidates](docs/assets/review-flow-en.svg)
+![Compare identifiers, names and contact details. Use the score and reasons to review each candidate pair.](docs/assets/review-flow-en.png)
 
 You can record **Duplicate** or **Not a duplicate**. Decisions are saved separately; the report does not merge, block or delete BP master data. A score helps prioritize review; it is not a probability or a final identity decision.
 
