@@ -4,7 +4,7 @@
 
 The first goal is a small, explainable result: choose known test BPs, run a scan and understand why each pair was suggested. Recording decisions and regular background scans come afterwards.
 
-![Prepare the report, permissions and a limited first scan](assets/setup-map-en.svg)
+![Activate the report in SE38, grant display access for approved BP groups and start with a small masked sample.](assets/setup-map-en.png)
 
 <a id="install"></a>
 ## 1. Install the report
@@ -69,6 +69,8 @@ At least one matching rule or Turkish checks must remain enabled. A different ex
 
 <a id="decisions"></a>
 ## 4. Review and optionally save a decision
+
+![A decision is saved immediately for the pair. Neither business partner is changed.](assets/decision-en.png)
 
 1. Read the finding type. `DUPLICATE` is a candidate pair; `INVALID_TAX_ID` is an optional checksum finding about one BP and has no decision action.
 2. Read the reasons and inspect both BPs through your usual review process. A high score can reflect a shared group IBAN, address or switchboard.

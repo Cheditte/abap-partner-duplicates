@@ -4,7 +4,7 @@
 
 İlk hedef küçük ve anlaşılır bir sonuçtur: bildiğiniz test BP’lerini seçin, tarayın ve adayların neden gösterildiğini anlayın. Karar kaydetme ve düzenli job planlama daha sonra gelir.
 
-![Raporu, yetkileri ve sınırlı ilk taramayı hazırlayın](../assets/setup-map-tr.svg)
+![Raporu SE38’de etkinleştirin, izinli BP gruplarına görüntüleme yetkisi verin ve küçük bir örneği maskeleme açıkken tarayın.](../assets/setup-map-tr.png)
 
 <a id="install"></a>
 ## 1. Raporu kurun
@@ -69,6 +69,8 @@ En az bir eşleştirme kuralı veya Türk kontrolü açık kalmalıdır. Farklı
 
 <a id="decisions"></a>
 ## 4. Adayları inceleyin, isterseniz karar kaydedin
+
+![Karar çift için hemen kaydedilir. Her iki iş ortağının ana verileri korunur.](../assets/decision-tr.png)
 
 1. Bulgu türünü okuyun. `DUPLICATE` aday çift; `INVALID_TAX_ID` tek BP için isteğe bağlı kontrol bulgusudur ve karar düğmesi yoktur.
 2. Nedenleri okuyup iki BP’yi normal inceleme sürecinizle kontrol edin. Yüksek puan ortak grup IBAN’ından, adresten veya santralden kaynaklanabilir.
